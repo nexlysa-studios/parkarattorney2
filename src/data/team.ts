@@ -17,16 +17,16 @@ export const team: TeamMember[] = [
     email: "nazeer@parklaw.co.za",
   },
   {
+    name: "Stephan November",
+    position: "Attorney and Associate",
+    phone: "079 619 8399",
+    email: "stephan@parklaw.co.za",
+  },
+  {
     name: "Hayley Botha",
     position: "Office Manager and Deceased Estates Administrator",
     phone: "067 809 6833",
     email: "hayley@parklaw.co.za",
-  },
-  {
-    name: "Towfeeq Williams",
-    position: "Candidate Attorney",
-    phone: "063 658 5672",
-    email: "towfeeq@parklaw.co.za",
   },
   {
     name: "Fatima Albertyn",
@@ -35,10 +35,10 @@ export const team: TeamMember[] = [
     email: "fatimaa@parklaw.co.za",
   },
   {
-    name: "Stephan November",
-    position: "Paralegal",
-    phone: "079 619 8399",
-    email: "stephan@parklaw.co.za",
+    name: "Towfeeq Williams",
+    position: "Candidate Attorney",
+    phone: "063 658 5672",
+    email: "towfeeq@parklaw.co.za",
   },
   {
     name: "Annelise Theron",

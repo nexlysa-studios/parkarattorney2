@@ -12,7 +12,7 @@ export const Route = createFileRoute("/insights/")({
       {
         name: "description",
         content:
-          "Legal knowledge, plainly written — draft articles from Parkar Attorneys Inc. on agreements, property transactions and preparing for a consultation.",
+          "Legal knowledge, plainly written — draft articles from Parkar Attorneys Inc. on agreements and preparing for a consultation.",
       },
       { property: "og:title", content: `Insights | ${site.name}` },
       { property: "og:description", content: "Legal knowledge, plainly written." },

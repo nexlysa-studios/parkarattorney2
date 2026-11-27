@@ -51,14 +51,14 @@ export function Navbar() {
             : "border-b border-border/70 bg-ivory/75 shadow-sm backdrop-blur-xl"
         }`}
       >
-        <div className="container-editorial flex h-[4.25rem] items-center justify-between gap-6 lg:h-20">
+        <div className="container-editorial flex h-20 items-center justify-between gap-6 lg:h-24">
           <Link to="/" aria-label={`${site.name} — home`} className="flex shrink-0 items-center">
             <img
               src={logoAsset}
               alt={`${site.name} logo`}
               width={124}
               height={107}
-              className="h-11 w-auto lg:h-14"
+              className="h-16 w-auto lg:h-[4.75rem]"
               data-header-logo
             />
           </Link>
@@ -110,8 +110,8 @@ export function Navbar() {
             transition={{ duration: 0.35, ease: easing }}
             className="fixed inset-0 z-40 flex flex-col bg-evergreen lg:hidden"
           >
-            <div className="flex h-[4.25rem] items-center px-6">
-              <img src={logoAsset} alt="" className="h-10 w-auto rounded-sm bg-ivory p-1" />
+            <div className="flex h-20 items-center px-6">
+              <img src={logoAsset} alt="" className="h-14 w-auto rounded-sm bg-ivory p-1" />
             </div>
             <nav aria-label="Mobile" className="flex flex-1 flex-col justify-center px-8">
               <ul className="space-y-2">

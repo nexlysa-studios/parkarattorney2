@@ -349,13 +349,25 @@ function Contact() {
                     <div>
                       <dt className="text-xs tracking-wide text-ivory/50">Telephone</dt>
                       <dd className={site.contact.phoneDisplay ?? site.contact.phone ? "" : "italic text-ivory/40"}>
-                        {site.contact.phoneDisplay ?? site.contact.phone ?? "To be confirmed by the firm"}
+                        {site.contact.phone ? (
+                          <a href={`tel:${site.contact.phone}`} className="underline-offset-4 hover:underline">
+                            {site.contact.phoneDisplay ?? site.contact.phone}
+                          </a>
+                        ) : (
+                          "To be confirmed by the firm"
+                        )}
                       </dd>
                     </div>
                     <div>
                       <dt className="text-xs tracking-wide text-ivory/50">Email</dt>
                       <dd className={site.contact.email ? "" : "italic text-ivory/40"}>
-                        {site.contact.email ?? "To be confirmed by the firm"}
+                        {site.contact.email ? (
+                          <a href={`mailto:${site.contact.email}`} className="underline-offset-4 hover:underline">
+                            {site.contact.email}
+                          </a>
+                        ) : (
+                          "To be confirmed by the firm"
+                        )}
                       </dd>
                     </div>
                     <div>

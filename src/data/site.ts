@@ -12,34 +12,35 @@ export const site = {
   shortName: "Parkar Attorneys",
   eyebrowName: "Parkar Attorneys Inc.",
   description:
-    "A South African legal practice assisting with family, corporate and commercial, eviction, civil litigation, wills and estates, criminal, immigration, and labour matters.",
+    "A solution-based South African law firm assisting with family, corporate and commercial, eviction, civil litigation, wills and estates, criminal, immigration, and labour matters.",
   // PLACEHOLDER: tagline pending firm approval — provisional marketing copy.
-  tagline: "Clarity in Law. Confidence in Every Step.",
+  tagline: "A Solution-Based Law Firm.",
   heroSupport:
-    "Professional legal guidance grounded in careful thinking, clear communication, and a considered approach to every matter.",
-  introStatement: "Every legal matter deserves clarity, diligence, and a considered strategy.",
+    "We take a solution-based approach to legal matters, combining careful thinking, clear communication and practical strategies tailored to each client's circumstances.",
+  introStatement: "Every legal matter deserves a clear, solution-based strategy.",
   introSupport:
-    "We approach each matter with careful attention to its facts, its context and the people behind it — explaining options plainly and building a strategy that moves you forward with confidence.",
-  firmIntroHeading: "A considered approach to legal practice.",
+    "We approach each matter with careful attention to its facts, context and the people behind it — explaining options plainly and developing a practical way forward together.",
+  firmIntroHeading: "A solution-based approach to legal practice.",
   firmIntroBody:
-    "Parkar Attorneys Inc. is a South African legal practice built on careful thinking and clear communication. We take the time to understand each matter properly before advising — because good counsel begins with listening.",
+    "Parkar Attorneys Inc. is a South African solution-based law firm built on careful thinking and clear communication. We take the time to understand each matter properly before advising, then work with clients to identify a practical way forward.",
   // PLACEHOLDER: founding date, membership bodies and office location are
   // withheld until the firm confirms them.
   foundedNote: null as string | null,
   locationNote: null as string | null,
 
   contact: {
-    // PLACEHOLDER: no live contact details yet. When the firm supplies them,
-    // fill these in — the site activates click-to-call, email and WhatsApp
-    // automatically once they are non-null.
-    phone: null as string | null,
-    phoneDisplay: null as string | null,
-    email: null as string | null,
+    // Contact details supplied by the firm; click-to-call and email activate
+    // automatically when these values are present.
+    phone: "+27759360941" as string | null,
+    phoneDisplay: "+27 75 936 0941" as string | null,
+    email: "admin@parklaw.co.za" as string | null,
     whatsapp: null as string | null,
     whatsappDisplay: null as string | null,
-    address: null as string | null,
+    address: "Unit E1, Century Square, Heron Crescent, Century City, Cape Town 7441" as string | null,
     hours: null as string | null,
   },
+  mapEmbedUrl:
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3312.046299099067!2d18.515741711044523!3d-33.88846141996562!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc5db8c4b2fbff%3A0xf639f3cf8e17333c!2sRap%20Tek%20Solutions!5e0!3m2!1sen!2sza!4v1795787903038!5m2!1sen!2sza",
 };
 
 export const navLinks = [

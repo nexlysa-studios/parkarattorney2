@@ -5,8 +5,8 @@ import heroImage from "@/assets/hero-architecture.jpg";
 import firmImage from "@/assets/firm-interior.jpg";
 import { Reveal, heroContainerVariants, heroLineVariants, easing } from "@/components/Reveal";
 import { ApproachSection } from "@/components/ApproachSection";
+import TechText from "@/components/TechText";
 import { CtaBanner } from "@/components/CtaBanner";
-import DitherVeil from "@/components/DitherVeil";
 import { site } from "@/data/site";
 import { services } from "@/data/services";
 import { articles, formatDate } from "@/data/insights";
@@ -19,12 +19,12 @@ export const Route = createFileRoute("/")({
       {
         name: "description",
         content:
-          "Parkar Attorneys Inc. — professional legal guidance grounded in careful thinking and clear communication. Discuss your matter with our team.",
+          "Parkar Attorneys Inc. is a solution-based law firm offering practical legal guidance grounded in careful thinking and clear communication.",
       },
       { property: "og:title", content: `${site.name} | Attorneys in South Africa` },
       {
         property: "og:description",
-        content: "Clarity in Law. Confidence in Every Step. A South African legal practice.",
+        content: "A solution-based South African law firm. Practical legal guidance tailored to each matter.",
       },
       { property: "og:type", content: "website" },
     ],
@@ -32,7 +32,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-const heroLines = ["Clarity in Law.", "Confidence in", "Every Step."];
+const heroLines = ["A Solution-Based", "Law Firm."];
 
 function Index() {
   const reduced = useReducedMotion();
@@ -215,7 +215,7 @@ function Index() {
           <Reveal>
             <p className="eyebrow text-forest">Our Approach</p>
             <h2 className="heading-serif mt-4 max-w-2xl text-4xl text-foreground lg:text-5xl">
-              A considered process for every matter.
+              A solution-based process for every matter.
             </h2>
           </Reveal>
           <div className="mt-14 lg:mt-20">
@@ -383,26 +383,61 @@ function Index() {
       <CtaBanner />
 
       {/* ——— Closing visual ——— */}
-      <section className="relative isolate h-[min(80svh,600px)] min-h-[420px] w-full overflow-hidden bg-evergreen">
-        <div className="absolute inset-0" aria-hidden="true">
-          <DitherVeil
-            src="https://images.unsplash.com/photo-1737071371043-761e02b1ef95?q=80&w=1400&auto=format&fit=crop"
-            pattern="floyd"
-            pixelSize={2}
-            inkColor="#120f17"
-            paperColor="#f4f1ea"
-            revealRadius={200}
-            softness={0.6}
-            linger={1}
-            style={{ width: "100%", height: "100%" }}
+      <section className="relative isolate flex min-h-[520px] items-center justify-center overflow-hidden bg-[#0d0d10] py-28 sm:min-h-[640px] lg:min-h-[720px]">
+        <div className="absolute inset-0 bg-gradient-to-b from-[#100e14] via-[#101c19] to-evergreen" aria-hidden="true" />
+        <div className="container-editorial relative z-10 text-center">
+          <TechText
+            text="Parkar Attorneys Inc."
+            fontFamily="Cormorant Garamond, serif"
+            fontWeight={500}
+            fontSize={176}
+            color="#f4f1ea"
+            accentColor="#d6c29a"
+            reveal="letter"
+            specks={16}
+            selection={false}
+            labels={false}
+            draggable={false}
+            clickKick
+            intro="assemble"
+            introDuration={1.8}
+            guides={false}
+            className="mx-auto max-w-6xl"
+            style={{ width: "100%", height: "300px" }}
           />
+          <p className="-mt-5 text-sm font-medium uppercase tracking-[0.24em] text-ivory/75 sm:text-base">
+            A Solution-Based Law Firm
+          </p>
         </div>
-        <div className="pointer-events-none relative z-10 flex h-full items-end bg-gradient-to-t from-evergreen/95 via-evergreen/25 to-transparent">
-          <div className="container-editorial w-full pb-12 sm:pb-16 lg:pb-20">
-            <p className="eyebrow text-champagne">{site.name}</p>
-            <h2 className="heading-serif mt-4 max-w-4xl text-5xl text-ivory sm:text-6xl lg:text-8xl">
-              Clarity for what matters most.
-            </h2>
+      </section>
+
+      <section className="border-t border-border bg-paper">
+        <div className="container-editorial grid gap-10 py-16 lg:grid-cols-12 lg:items-center lg:gap-14 lg:py-24">
+          <div className="lg:col-span-4">
+            <p className="eyebrow text-forest">Visit Us</p>
+            <h2 className="heading-serif mt-4 text-4xl text-foreground lg:text-5xl">Find our office.</h2>
+            <address className="mt-5 max-w-sm text-base not-italic leading-relaxed text-muted-foreground">
+              {site.contact.address}
+            </address>
+            <a
+              href={`mailto:${site.contact.email}`}
+              className="link-underline mt-5 inline-block text-sm font-semibold text-forest"
+            >
+              {site.contact.email}
+            </a>
+          </div>
+          <div className="overflow-hidden border border-border lg:col-span-8">
+            <iframe
+              title="Map showing the supplied Century City location"
+              src={site.mapEmbedUrl}
+              width="600"
+              height="450"
+              className="aspect-[4/3] w-full lg:aspect-[16/9]"
+              style={{ border: 0 }}
+              allowFullScreen
+              loading="lazy"
+              referrerPolicy="strict-origin-when-cross-origin"
+            />
           </div>
         </div>
       </section>

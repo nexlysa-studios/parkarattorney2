@@ -15,12 +15,12 @@ export const Route = createFileRoute("/about")({
       {
         name: "description",
         content:
-          "An introduction to Parkar Attorneys Inc. — our approach to legal practice, our values and how we work with clients.",
+          "An introduction to Parkar Attorneys Inc., a solution-based law firm, and how we work with clients.",
       },
       { property: "og:title", content: `Our Firm | ${site.name}` },
       {
         property: "og:description",
-        content: "A considered approach to legal practice.",
+        content: "A solution-based approach to legal practice.",
       },
       { property: "og:type", content: "website" },
     ],
@@ -33,7 +33,7 @@ function About() {
     <>
       <PageHeader
         eyebrow="Our Firm"
-        title="A considered approach to legal practice."
+        title="A solution-based approach to legal practice."
         intro={site.firmIntroBody}
       />
 
@@ -63,8 +63,9 @@ function About() {
                   matter properly before advising on it.
                 </p>
                 <p>
-                  Our approach is deliberately unpretentious: careful thinking, clear communication
-                  and diligent preparation, applied to every matter regardless of its size.
+                  Our solution-based approach is deliberately unpretentious: careful thinking, clear
+                  communication and diligent preparation, applied to every matter regardless of its
+                  size.
                 </p>
               </div>
               {/* PLACEHOLDER: founding date, professional memberships and

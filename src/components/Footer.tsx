@@ -12,11 +12,11 @@ export function Footer() {
   const year = new Date().getFullYear();
   const c = site.contact;
 
-  const contactRows: Array<[string, string | null]> = [
-    ["Telephone", c.phoneDisplay ?? c.phone],
-    ["Email", c.email],
-    ["Address", c.address],
-    ["Office hours", c.hours],
+  const contactRows: Array<[string, string | null, string | null]> = [
+    ["Telephone", c.phoneDisplay ?? c.phone, c.phone ? `tel:${c.phone}` : null],
+    ["Email", c.email, c.email ? `mailto:${c.email}` : null],
+    ["Address", c.address, null],
+    ["Office hours", c.hours, null],
   ];
 
   return (
@@ -29,7 +29,7 @@ export function Footer() {
               alt={`${site.name} logo`}
               width={124}
               height={107}
-              className="h-16 w-auto"
+              className="h-24 w-auto"
             />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-muted-foreground">
               {site.description}
@@ -80,11 +80,17 @@ export function Footer() {
           <div className="lg:col-span-3">
             <h2 className="eyebrow text-foreground/70">Contact</h2>
             <dl className="mt-5 space-y-3 text-sm">
-              {contactRows.map(([label, value]) => (
+              {contactRows.map(([label, value, href]) => (
                 <div key={label}>
                   <dt className="text-xs tracking-wide text-muted-foreground/70">{label}</dt>
                   <dd className={value ? "text-foreground" : "text-muted-foreground/50 italic"}>
-                    {value ?? "To be confirmed by the firm"}
+                    {href ? (
+                      <a href={href} className="link-underline">
+                        {value}
+                      </a>
+                    ) : (
+                      value ?? "To be confirmed by the firm"
+                    )}
                   </dd>
                 </div>
               ))}
